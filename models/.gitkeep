@@ -1,0 +1,2 @@
+# Model files are not tracked in Git due to size
+# After training, place brain_tumor_cnn.pth here
